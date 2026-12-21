@@ -1,0 +1,3 @@
+NSCameraUsageDescription = "Sync usa tu cámara para grabarte en tus Caps.";
+NSMicrophoneUsageDescription = "Sync usa tu micrófono para grabarte en tus Caps.";
+NSScreenCaptureUsageDescription = "Sync graba tu pantalla para crear tus Caps.";

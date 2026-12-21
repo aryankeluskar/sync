@@ -1,0 +1,3 @@
+# Secret bearer token required for uploads and management API calls.
+# Generate a random value with: openssl rand -hex 32
+UPLOAD_TOKEN=

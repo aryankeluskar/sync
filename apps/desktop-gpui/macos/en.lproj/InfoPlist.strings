@@ -1,0 +1,3 @@
+NSCameraUsageDescription = "Sync uses your camera to record you in your recordings";
+NSMicrophoneUsageDescription = "Sync uses your microphone to record you in your recordings";
+NSScreenCaptureUsageDescription = "Sync captures your screen as part of recording your recordings";

@@ -1,0 +1,23 @@
+{
+  "name": "sync-share-worker",
+  "version": "0.1.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy && wrangler d1 migrations apply DB --remote -y",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0",
+    "typescript": "^5.8.0",
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "UPLOAD_TOKEN": {
+        "description": "Secret bearer token used by the Sync desktop app to upload recordings. Generate one with: openssl rand -hex 32"
+      }
+    }
+  }
+}

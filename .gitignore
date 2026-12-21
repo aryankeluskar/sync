@@ -1,0 +1,22 @@
+# OS & Editor
+.DS_Store
+*.swp
+.vscode/
+
+# Local private notes / plans / launch drafts (never push)
+.local/
+
+# Build & Cargo
+target/
+apps/desktop-gpui/target/
+dist/
+**/*.rs.bk
+
+# Worker secrets, deps, and local Wrangler state
+worker/node_modules/
+worker/.wrangler/
+worker/.dev.vars
+worker/wrangler.local.jsonc
+.env
+.env.local
+sync.env
